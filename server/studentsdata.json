@@ -1,0 +1,51 @@
+[
+  {
+    "idNumber": "00",
+    "firstName": "Darrel",
+    "lastName": "Fernandez",
+    "middleName": "amolang",
+    "course": "BSIT",
+    "yearLevel": "3",
+    "photo": "/uploads/1775469704834-Logo.jpg"
+  },
+  {
+    "_id": "f19795b3-4fe0-4993-a1ff-4fafd1e60372",
+    "idNumber": "789",
+    "firstName": "Juswa",
+    "lastName": "amarillo",
+    "middleName": "pogi",
+    "course": "BSCE",
+    "yearLevel": "3",
+    "photo": "/uploads/1776067087775-aa804be031cebdd0cc0861d1fcabb19e.jpg"
+  },
+  {
+    "_id": "f20fe343-0913-4116-b197-9aeee4887f97",
+    "idNumber": "001",
+    "firstName": "Aaron",
+    "lastName": "Babaran",
+    "middleName": "",
+    "course": "BSIT",
+    "yearLevel": "4",
+    "photo": "/uploads/1776068200493-Blackpink lisa wallpaper 2024.jpg"
+  },
+  {
+    "_id": "cc70e8c3-0c25-489f-94d2-fed8df6a1c0d",
+    "idNumber": "234",
+    "firstName": "Marion",
+    "lastName": "Esquibal",
+    "middleName": "A",
+    "course": "BSECE",
+    "yearLevel": "4",
+    "photo": "/uploads/1776071979857-3531c4525bd3ca8c47ec1e25f7c256a9.jpg"
+  },
+  {
+    "_id": "1bf49a22-bf86-4637-81f0-2dba71ff3e36",
+    "idNumber": "123",
+    "firstName": "eweq",
+    "lastName": "dwdaw",
+    "middleName": "",
+    "course": "BSLIS",
+    "yearLevel": "2",
+    "photo": "/uploads/1776334078659-aa804be031cebdd0cc0861d1fcabb19e.jpg"
+  }
+]

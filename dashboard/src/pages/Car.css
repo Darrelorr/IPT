@@ -1,0 +1,23 @@
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  margin-left: 220px;
+}
+
+.car-container {
+  flex: 1;
+  display: flex;
+  padding: 40px;
+  gap: 40px;
+}
+
+.car {
+  width: 40%;
+  text-align: center;
+}
+
+.car-preview {
+  width: 60%;
+  padding-left: 100px;
+  text-align: left;
+}

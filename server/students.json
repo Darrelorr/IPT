@@ -1,0 +1,66 @@
+[
+  {
+    "idNumber": "123",
+    "firstName": "awd",
+    "lastName": "awd",
+    "middleName": "sad",
+    "course": "awdasd",
+    "yearLevel": "23123"
+  },
+  {
+    "idNumber": "112",
+    "firstName": "Darrel",
+    "lastName": "Fernandez",
+    "middleName": "amolang",
+    "course": "bsit",
+    "yearLevel": "3"
+  },
+  {
+    "idNumber": "1",
+    "firstName": "Darrel",
+    "lastName": "Fernandez",
+    "middleName": "A",
+    "course": "BSIT",
+    "yearLevel": "3"
+  },
+  {
+    "idNumber": "001",
+    "firstName": "smu",
+    "lastName": "oawmnfodpnaw",
+    "middleName": "Amolang",
+    "course": "dare",
+    "yearLevel": "-1"
+  },
+  {
+    "idNumber": "09",
+    "firstName": "Juswa",
+    "lastName": "Amarillo",
+    "middleName": "Pogi",
+    "course": "BSIT",
+    "yearLevel": "3"
+  },
+  {
+    "idNumber": "11",
+    "firstName": "Aaron",
+    "lastName": "Babaran",
+    "middleName": "L",
+    "course": "BSIT",
+    "yearLevel": "4"
+  },
+  {
+    "idNumber": "3",
+    "firstName": "awdaw",
+    "lastName": "To kill a mocking bird",
+    "middleName": "adw",
+    "course": "1960",
+    "yearLevel": "-1"
+  },
+  {
+    "idNumber": "000",
+    "firstName": "awdawd",
+    "lastName": "am",
+    "middleName": "123",
+    "course": "dawda",
+    "yearLevel": "-5"
+  }
+]
